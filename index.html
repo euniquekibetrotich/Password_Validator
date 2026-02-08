@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Password Validator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Password Validator</h2>
+
+    <input 
+        type="password" 
+        id="password" 
+        placeholder="Enter password"
+        onkeyup="validatePassword()"
+    >
+
+    <ul id="rules">
+        <li id="length">❌ At least 8 characters</li>
+        <li id="uppercase">❌ One uppercase letter</li>
+        <li id="lowercase">❌ One lowercase letter</li>
+        <li id="number">❌ One number</li>
+        <li id="special">❌ One special character</li>
+    </ul>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
